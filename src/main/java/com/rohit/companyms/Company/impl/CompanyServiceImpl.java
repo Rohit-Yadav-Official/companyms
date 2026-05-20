@@ -72,7 +72,7 @@ public class CompanyServiceImpl implements CompanyService {
     }
 
 
-
+    //upload company logo , or bg
     @Override
     public void uploadFile(Long companyId, MultipartFile file, String type) throws IllegalArgumentException, IOException {
         // Validate file type
